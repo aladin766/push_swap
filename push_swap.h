@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
+/*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 01:43:12 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/27 01:47:06 by bensalahmou      ###   ########.fr       */
+/*   Updated: 2026/11/28 23:46:59 by laa              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -51,5 +51,17 @@ void	swap(t_stack **stack);
 void	push(t_stack **src, t_stack **dst);
 void	rotate(t_stack **stack);
 void	reverse_rotate(t_stack **stack);
+void	ctx_init(t_ctx *c);
+void	sa(t_ctx *c);
+void	sb(t_ctx *c);
+void	ss(t_ctx *c);
+void	pa(t_ctx *c);
+void	pb(t_ctx *c);
+void	ra(t_ctx *c);
+void	rb(t_ctx *c);
+void	rr(t_ctx *c);
+void	rra(t_ctx *c);
+void	rrb(t_ctx *c);
+void	rrr(t_ctx *c);
 
 #endif
