@@ -6,7 +6,7 @@
 /*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 03:22:21 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/28 17:55:07 by laa              ###   ########.fr       */
+/*   Updated: 2026/11/29 20:59:49 by laa              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,6 +20,7 @@ t_stack	*stack_new(int value)
 	if (!node)
 		return (NULL);
 	node->value = value;
+	node->rank = 0;
 	node->next = NULL;
 	return (node);
 }

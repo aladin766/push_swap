@@ -6,7 +6,7 @@
 /*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 01:43:12 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/28 23:46:59 by laa              ###   ########.fr       */
+/*   Updated: 2026/11/29 21:00:15 by laa              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -19,6 +19,7 @@
 typedef struct s_stack
 {
 	int	value;
+	int	rank;
 	struct s_stack *next;
 } t_stack;
 
@@ -63,5 +64,6 @@ void	rr(t_ctx *c);
 void	rra(t_ctx *c);
 void	rrb(t_ctx *c);
 void	rrr(t_ctx *c);
+void	assign_ranks(t_stack *a);
 
 #endif
