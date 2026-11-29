@@ -6,7 +6,7 @@
 /*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 01:43:12 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/29 21:00:15 by laa              ###   ########.fr       */
+/*   Updated: 2026/11/29 22:12:03 by laa              ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -65,5 +65,7 @@ void	rra(t_ctx *c);
 void	rrb(t_ctx *c);
 void	rrr(t_ctx *c);
 void	assign_ranks(t_stack *a);
+int		is_sorted(t_stack *a);
+int		stack_size(t_stack *s);
 
 #endif
