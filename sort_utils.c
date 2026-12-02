@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   sort_utils.c                                       :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
+/*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 22:10:08 by laa               #+#    #+#             */
-/*   Updated: 2026/11/29 23:24:27 by laa              ###   ########.fr       */
+/*   Updated: 2026/12/02 14:25:30 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -38,4 +38,31 @@ int	find_pos(t_stack *s, int rank)
         s = s->next;
     }
     return (-1);
+}
+
+void	bring_to_top(t_ctx *c, int rank)
+{
+	int	pos;
+	int	size;
+
+	pos = find_pos(c->a, rank);
+	size = stack_size(c->a);
+	if (pos < 0)
+		return ;
+	if (pos <= size / 2)
+	{
+		while (pos > 0)
+		{
+			ra(c);
+			pos--;
+		}
+	}
+	else
+	{
+		while (pos < size)
+		{
+			rra(c);
+			pos++;
+		}
+	}
 }
