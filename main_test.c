@@ -19,8 +19,9 @@ t_stack	*build(int *tab, int n)
 	return (head);
 }
 
-void	print_stack(t_stack *s)
+void	print_stack(char *name, t_stack *s)
 {
+	printf("%s : ", name);
 	while (s)
 	{
 		printf("%d ", s->value);
@@ -31,17 +32,16 @@ void	print_stack(t_stack *s)
 
 int	main(void)
 {
-	int		tab[] = {40, -7, 15, 8, 99};
+	int		tab[] = {5, 2, 8, 0, 7, 3, 1, 6, 4};
 	t_ctx	c;
 
 	ctx_init(&c);
-	c.b = build(tab, 5);
-	assign_ranks(c.b);
-	bring_to_top_b(&c, 4);
-	print_stack(c.b);
-	bring_to_top_b(&c, 0);
-	print_stack(c.b);
-	printf("rb : %d, rrb : %d\n", c.count[RB], c.count[RRB]);
+	c.a = build(tab, 9);
+	sort_medium(&c);
+	print_stack("a", c.a);
+	print_stack("b", c.b);
+	printf("ra : %d, pb : %d\n", c.count[RA], c.count[PB]);
+	free_stack(c.a);
 	free_stack(c.b);
 	return (0);
 }

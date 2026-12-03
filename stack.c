@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   stack.c                                            :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
+/*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 03:22:21 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/29 20:59:49 by laa              ###   ########.fr       */
+/*   Updated: 2026/12/03 22:43:26 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -27,11 +27,14 @@ t_stack	*stack_new(int value)
 
 void	free_stack(t_stack *stack)
 {
-	t_stack *tmp;
-	
-	tmp = stack->next;
-	free(stack);
-	stack = tmp;
+	t_stack	*tmp;
+
+	while (stack)
+	{
+		tmp = stack->next;
+		free(stack);
+		stack = tmp;
+	}
 }
 
 void	ctx_init(t_ctx *c)
