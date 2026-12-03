@@ -3,10 +3,10 @@
 /*                                                        :::      ::::::::   */
 /*   push_swap.h                                        :+:      :+:    :+:   */
 /*                                                    +:+ +:+         +:+     */
-/*   By: laa <laa@student.42.fr>                    +#+  +:+       +#+        */
+/*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 01:43:12 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/11/29 23:20:16 by laa              ###   ########.fr       */
+/*   Updated: 2026/12/02 14:26:59 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -69,5 +69,6 @@ int		is_sorted(t_stack *a);
 int		stack_size(t_stack *s);
 double	compute_disorder(t_stack *a);
 int		find_pos(t_stack *s, int rank);
+void	bring_to_top_b(t_ctx *c, int rank);
 
 #endif

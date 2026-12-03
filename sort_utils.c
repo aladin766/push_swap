@@ -6,7 +6,7 @@
 /*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/29 22:10:08 by laa               #+#    #+#             */
-/*   Updated: 2026/12/02 14:25:30 by bensalahmou      ###   ########.fr       */
+/*   Updated: 2026/12/02 14:27:31 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -62,6 +62,33 @@ void	bring_to_top(t_ctx *c, int rank)
 		while (pos < size)
 		{
 			rra(c);
+			pos++;
+		}
+	}
+}
+
+void	bring_to_top_b(t_ctx *c, int rank)
+{
+	int	pos;
+	int	size;
+
+	pos = find_pos(c->b, rank);
+	size = stack_size(c->b);
+	if (pos < 0)
+		return ;
+	if (pos <= size / 2)
+	{
+		while (pos > 0)
+		{
+			rb(c);
+			pos--;
+		}
+	}
+	else
+	{
+		while (pos < size)
+		{
+			rrb(c);
 			pos++;
 		}
 	}
