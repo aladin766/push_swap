@@ -6,7 +6,7 @@
 /*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/02 14:31:27 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/12/03 22:37:53 by bensalahmou      ###   ########.fr       */
+/*   Updated: 2026/12/03 23:22:22 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,19 @@ static void	push_chunks(t_ctx *c, int n, int size)
     }
 }
 
+static void	pull_back(t_ctx *c, int n)
+{
+	int	rank;
+
+    rank = n - 1;
+    while (rank >= 0)
+    {
+        bring_to_top_b(c, rank);
+        pa(c);
+        rank--;
+    }
+}
+
 void	sort_medium(t_ctx *c)
 {
     int n;
@@ -52,4 +65,5 @@ void	sort_medium(t_ctx *c)
         return ;
     assign_ranks(c->a);
     push_chunks(c, n, int_sqrt(n));
+    pull_back(c, n);
 }

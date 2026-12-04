@@ -6,7 +6,7 @@
 /*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 03:22:21 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/12/03 22:43:26 by bensalahmou      ###   ########.fr       */
+/*   Updated: 2026/12/04 01:05:29 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -43,6 +43,9 @@ void	ctx_init(t_ctx *c)
 
 	c->a = NULL;
 	c->b = NULL;
+	c->disorder = 0.0;
+	c->strategy = "none";
+	c->complexity = "none";
 	i = 0;
 	while (i < OP_COUNT)
 	{

@@ -6,7 +6,7 @@
 /*   By: bensalahmouhemed <bensalahmouhemed@stud    +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/11/26 01:43:12 by bensalahmou       #+#    #+#             */
-/*   Updated: 2026/12/03 22:37:49 by bensalahmou      ###   ########.fr       */
+/*   Updated: 2026/12/04 01:05:43 by bensalahmou      ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -41,9 +41,12 @@ typedef enum e_op
 
 typedef struct s_ctx
 {
-	t_stack	*a;
-	t_stack	*b;
-	int		count[OP_COUNT];
+	t_stack		*a;
+	t_stack		*b;
+	int			count[OP_COUNT];
+	double		disorder;
+	const char	*strategy;
+	const char	*complexity;
 }	t_ctx;
 
 t_stack	*stack_new(int value);
@@ -71,5 +74,8 @@ double	compute_disorder(t_stack *a);
 int		find_pos(t_stack *s, int rank);
 void	bring_to_top_b(t_ctx *c, int rank);
 void	sort_medium(t_ctx *c);
+void	sort_adaptive(t_ctx *c);
+void	sort_simple(t_ctx *c);
+void	sort_complex(t_ctx *c);
 
 #endif

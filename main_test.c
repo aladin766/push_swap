@@ -40,7 +40,9 @@ int	main(void)
 	sort_medium(&c);
 	print_stack("a", c.a);
 	print_stack("b", c.b);
-	printf("ra : %d, pb : %d\n", c.count[RA], c.count[PB]);
+	printf("trie : %d\n", is_sorted(c.a));
+	printf("ra : %d, rb : %d, rrb : %d, pa : %d, pb : %d\n",
+		c.count[RA], c.count[RB], c.count[RRB], c.count[PA], c.count[PB]);
 	free_stack(c.a);
 	free_stack(c.b);
 	return (0);
