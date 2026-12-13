@@ -14,30 +14,30 @@
 
 int	stack_size(t_stack *s)
 {
-    int n;
+	int	n;
 
-    n = 0;
-    while (s)
-    {
-        n++;
-        s = s->next;
-    }
-    return (n);
+	n = 0;
+	while (s)
+	{
+		n++;
+		s = s->next;
+	}
+	return (n);
 }
 
 int	find_pos(t_stack *s, int rank)
 {
 	int	pos;
 
-    pos = 0;
-    while (s)
-    {
-        if (s->rank == rank)
-            return (pos);
-        pos++;
-        s = s->next;
-    }
-    return (-1);
+	pos = 0;
+	while (s)
+	{
+		if (s->rank == rank)
+			return (pos);
+		pos++;
+		s = s->next;
+	}
+	return (-1);
 }
 
 void	bring_to_top(t_ctx *c, int rank)

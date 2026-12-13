@@ -14,14 +14,14 @@
 
 void	pa(t_ctx *c)
 {
-    push(&c->b, &c->a);
-    c->count[PA]++;
-    write(1, "pa\n", 3);
+	push(&c->b, &c->a);
+	c->count[PA]++;
+	write(1, "pa\n", 3);
 }
 
 void	pb(t_ctx *c)
 {
-    push(&c->a, &c->b);
-    c->count[PB]++;
-    write(1, "pb\n", 3);
+	push(&c->a, &c->b);
+	c->count[PB]++;
+	write(1, "pb\n", 3);
 }

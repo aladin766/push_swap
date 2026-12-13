@@ -13,15 +13,15 @@
 #ifndef PUSH_SWAP_H
 # define PUSH_SWAP_H
 
-#include <unistd.h>
-#include <stdlib.h>
+# include <unistd.h>
+# include <stdlib.h>
 
 typedef struct s_stack
 {
-	int	value;
-	int	rank;
-	struct s_stack *next;
-} t_stack;
+	int				value;
+	int				rank;
+	struct s_stack	*next;
+}	t_stack;
 
 typedef enum e_op
 {
@@ -72,6 +72,7 @@ int		is_sorted(t_stack *a);
 int		stack_size(t_stack *s);
 double	compute_disorder(t_stack *a);
 int		find_pos(t_stack *s, int rank);
+void	bring_to_top(t_ctx *c, int rank);
 void	bring_to_top_b(t_ctx *c, int rank);
 void	sort_medium(t_ctx *c);
 void	sort_adaptive(t_ctx *c);

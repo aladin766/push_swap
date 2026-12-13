@@ -19,22 +19,22 @@ double	compute_disorder(t_stack *a)
 	int		mistakes;
 	int		total;
 
-    mistakes = 0;
-    total = 0;
-    i = a;
-    while (i)
-    {
-        j = i->next;
-        while (j)
-        {
-            total++;
-            if (i->value > j->value)
-                mistakes++;
-            j = j->next;
-        }
-        i = i->next;
-    }
-    if (total == 0)
+	mistakes = 0;
+	total = 0;
+	i = a;
+	while (i)
+	{
+		j = i->next;
+		while (j)
+		{
+			total++;
+			if (i->value > j->value)
+				mistakes++;
+			j = j->next;
+		}
+		i = i->next;
+	}
+	if (total == 0)
 		return (0.0);
 	return ((double)mistakes / total);
 }

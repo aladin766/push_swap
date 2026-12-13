@@ -14,7 +14,7 @@
 
 t_stack	*stack_new(int value)
 {
-	t_stack *node;
+	t_stack	*node;
 
 	node = malloc(sizeof(t_stack));
 	if (!node)
